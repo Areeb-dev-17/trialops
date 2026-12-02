@@ -348,11 +348,6 @@ The application is designed for deployment on Vercel.
 | Output directory | dist |
 | Install command | npm install |
 
-## AI Assistance
-
-AI-assisted development tools were used during the implementation to support architecture exploration, code generation, UI refinement and technical documentation.
-
-The implementation is intended to be reviewed and demonstrated by the developer, including its architecture, business logic, technical decisions and limitations.
 
 ## Author
 

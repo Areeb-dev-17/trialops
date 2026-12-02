@@ -1,0 +1,5 @@
+import {Alert,Box,Button,Card,CardContent,Chip,Skeleton,Stack,Typography} from '@mui/material';
+export function Heading({title,subtitle}){return <Box mb={3}><Typography component="h1" variant="h4">{title}</Typography><Typography color="text.secondary" mt={.5}>{subtitle}</Typography></Box>}
+export function Stat({label,value,detail}){return <Card><CardContent><Typography color="text.secondary" variant="body2">{label}</Typography><Typography variant="h4" my={1}>{value}</Typography><Typography variant="body2" color="text.secondary">{detail}</Typography></CardContent></Card>}
+export function RiskChip({value}){return <Chip size="small" label={value} color={value==='Critical'?'error':value==='At risk'?'warning':'success'} variant="outlined"/>}
+export function Feedback({query,children}){if(query.isPending)return <Stack aria-busy="true" aria-label="Loading data" spacing={2}>{[1,2,3].map(i=><Skeleton key={i} variant="rounded" height={90}/>)}</Stack>;if(query.isError)return <Alert severity="error" action={<Button onClick={()=>query.refetch()}>Retry</Button>}>Unable to load data. Please try again.</Alert>;return children;}
